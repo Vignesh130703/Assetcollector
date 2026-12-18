@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+  <rect width="1200" height="560" rx="14" fill="#0b0f17" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Left Panel: Excel Workbook -->
+  <rect x="32" y="32" width="552" height="496" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="52" y="52" width="190" height="28" rx="6" fill="#064e3b" stroke="#10b981"/>
+  <text x="147" y="70" text-anchor="middle" fill="#ecfdf5" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Multi-Sheet Excel (.xlsx)</text>
+  <text x="52" y="102" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="12">AutoFilters · Frozen Headers · OS Color-Coded Rows</text>
+
+  <!-- Excel Sheet Mockup -->
+  <rect x="52" y="120" width="512" height="360" rx="8" fill="#ffffff" stroke="#374151"/>
+  <rect x="52" y="120" width="512" height="34" rx="6" fill="#17365D"/>
+  <g fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">
+    <text x="66" y="141">Device Name ▼</text>
+    <text x="172" y="141">Model ▼</text>
+    <text x="275" y="141">Win Key ▼</text>
+    <text x="380" y="141">Office ▼</text>
+    <text x="470" y="141">IP Address ▼</text>
+  </g>
+  <rect x="53" y="155" width="510" height="30" fill="#DCEAF7"/>
+  <g fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">
+    <text x="66" y="174" font-weight="600">FINANCE-PC-01</text>
+    <text x="172" y="174">OptiPlex 7010</text>
+    <text x="275" y="174">VK7JG-...3V66T</text>
+    <text x="380" y="174">Business Std</text>
+    <text x="470" y="174">192.168.4.21</text>
+  </g>
+  <rect x="53" y="185" width="510" height="30" fill="#F1F7FD"/>
+  <g fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">
+    <text x="66" y="204" font-weight="600">HR-LAPTOP-04</text>
+    <text x="172" y="204">ProBook 450</text>
+    <text x="275" y="204">W269N-...8HVX7</text>
+    <text x="380" y="204">Office 2021</text>
+    <text x="470" y="204">192.168.4.45</text>
+  </g>
+  <rect x="53" y="215" width="510" height="30" fill="#DCEAF7"/>
+  <g fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">
+    <text x="66" y="234" font-weight="600">DESIGN-WS-02</text>
+    <text x="172" y="234">ThinkStation P3</text>
+    <text x="275" y="234">NRG8B-...9422T</text>
+    <text x="380" y="234">Business Std</text>
+    <text x="470" y="234">192.168.4.18</text>
+  </g>
+  <rect x="53" y="245" width="510" height="30" fill="#E9DDF7"/>
+  <g fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">
+    <text x="66" y="264" font-weight="600">STUDIO-MAC-01</text>
+    <text x="172" y="264">MacBook Pro</text>
+    <text x="275" y="264">macOS Sequoia</text>
+    <text x="380" y="264">Office 365</text>
+    <text x="470" y="264">192.168.4.52</text>
+  </g>
+  <rect x="53" y="275" width="510" height="30" fill="#DDEEDC"/>
+  <g fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">
+    <text x="66" y="294" font-weight="600">SERVER-UBU-01</text>
+    <text x="172" y="294">PowerEdge R450</text>
+    <text x="275" y="294">Ubuntu 24.04</text>
+    <text x="380" y="294">—</text>
+    <text x="470" y="294">192.168.4.10</text>
+  </g>
+
+  <!-- Excel Bottom Tabs -->
+  <rect x="52" y="446" width="512" height="34" fill="#e5e7eb"/>
+  <rect x="60" y="451" width="68" height="24" rx="4" fill="#ffffff"/>
+  <text x="94" y="467" text-anchor="middle" fill="#17365D" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">Systems</text>
+  <g fill="#4b5563" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">
+    <text x="160" y="467" text-anchor="middle">Monitor</text>
+    <text x="235" y="467" text-anchor="middle">Peripherals</text>
+    <text x="312" y="467" text-anchor="middle">Printers</text>
+    <text x="374" y="467" text-anchor="middle">CCTV</text>
+    <text x="426" y="467" text-anchor="middle">NVR</text>
+  </g>
+
+  <!-- Right Panel: Portrait A4 PDF -->
+  <rect x="616" y="32" width="552" height="496" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="636" y="52" width="236" height="28" rx="6" fill="#7f1d1d" stroke="#ef4444"/>
+  <text x="754" y="70" text-anchor="middle" fill="#fee2e2" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Portrait A4 PDF Report</text>
+  <text x="636" y="102" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="12">7–10 Records Per Page · Sheet-Specific Tables</text>
+
+  <!-- A4 Portrait Sheet Mockup -->
+  <rect x="742" y="118" width="300" height="390" rx="6" fill="#ffffff" stroke="#4b5563"/>
+  <rect x="742" y="118" width="300" height="34" rx="4" fill="#17365D"/>
+  <text x="756" y="139" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">ASSET INVENTORY REPORT (A4)</text>
+
+  <!-- 8 Compact Cards inside A4 -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="7.5">
+    <rect x="756" y="162" width="272" height="36" rx="3" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="756" y="162" width="272" height="12" rx="2" fill="#e2e8f0"/>
+    <text x="762" y="171" fill="#0f172a" font-weight="700">1. FINANCE-PC-01 · Dell OptiPlex 7010</text>
+    <text x="762" y="189" fill="#334155">Win 11 Pro (Yes) · i7 / 16GB · 192.168.4.21 (Static)</text>
+
+    <rect x="756" y="203" width="272" height="36" rx="3" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="756" y="203" width="272" height="12" rx="2" fill="#e2e8f0"/>
+    <text x="762" y="212" fill="#0f172a" font-weight="700">2. HR-LAPTOP-04 · HP ProBook 450 G9</text>
+    <text x="762" y="230" fill="#334155">Win 11 Pro (Yes) · i5 / 16GB · 192.168.4.45 (DHCP)</text>
+
+    <rect x="756" y="244" width="272" height="36" rx="3" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="756" y="244" width="272" height="12" rx="2" fill="#e2e8f0"/>
+    <text x="762" y="253" fill="#0f172a" font-weight="700">3. DESIGN-WS-02 · Lenovo ThinkStation P3</text>
+    <text x="762" y="271" fill="#334155">Win 11 Pro (Yes) · i9 / 32GB · 192.168.4.18 (Static)</text>
+
+    <rect x="756" y="285" width="272" height="36" rx="3" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="756" y="285" width="272" height="12" rx="2" fill="#e2e8f0"/>
+    <text x="762" y="294" fill="#0f172a" font-weight="700">4. IT-SUPPORT-01 · ASUS ExpertCenter D7</text>
+    <text x="762" y="312" fill="#334155">Win 10 Pro (Yes) · i5 / 16GB · 192.168.4.62 (Static)</text>
+
+    <rect x="756" y="326" width="272" height="36" rx="3" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="756" y="326" width="272" height="12" rx="2" fill="#e2e8f0"/>
+    <text x="762" y="335" fill="#0f172a" font-weight="700">5. RECEPTION-01 · Dell Vostro 3910</text>
+    <text x="762" y="353" fill="#334155">Win 11 Home (Yes) · i3 / 8GB · 192.168.4.77 (DHCP)</text>
+
+    <rect x="756" y="367" width="272" height="36" rx="3" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="756" y="367" width="272" height="12" rx="2" fill="#e2e8f0"/>
+    <text x="762" y="376" fill="#0f172a" font-weight="700">6. ACCOUNTS-PC-02 · HP ProDesk 400</text>
+    <text x="762" y="394" fill="#334155">Win 11 Pro (Yes) · i5 / 16GB · 192.168.4.34 (Static)</text>
+
+    <rect x="756" y="408" width="272" height="36" rx="3" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="756" y="408" width="272" height="12" rx="2" fill="#e2e8f0"/>
+    <text x="762" y="417" fill="#0f172a" font-weight="700">7. SALES-NB-03 · Lenovo ThinkPad E14</text>
+    <text x="762" y="435" fill="#334155">Win 11 Pro (Yes) · i5 / 16GB · 192.168.4.89 (DHCP)</text>
+
+    <rect x="756" y="449" width="272" height="36" rx="3" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="756" y="449" width="272" height="12" rx="2" fill="#e2e8f0"/>
+    <text x="762" y="458" fill="#0f172a" font-weight="700">8. ADMIN-PC-01 · Dell OptiPlex 5090</text>
+    <text x="762" y="476" fill="#334155">Win 11 Pro (Yes) · i7 / 16GB · 192.168.4.15 (Static)</text>
+  </g>
+</svg>

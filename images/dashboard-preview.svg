@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#070a0f"/>
+    </linearGradient>
+    <linearGradient id="redBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+    <linearGradient id="greenBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App Window -->
+  <rect width="1200" height="680" rx="12" fill="url(#bgGrad)" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Window Title Bar -->
+  <rect x="0" y="0" width="1200" height="32" rx="12" fill="#090d14"/>
+  <rect x="0" y="16" width="1200" height="16" fill="#090d14"/>
+  <circle cx="20" cy="16" r="5" fill="#ef4444"/>
+  <circle cx="38" cy="16" r="5" fill="#f59e0b"/>
+  <circle cx="56" cy="16" r="5" fill="#10b981"/>
+  <text x="600" y="20" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Asset Collector — Standalone Host</text>
+
+  <!-- Top Navigation Header -->
+  <rect x="12" y="40" width="1176" height="48" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+  <rect x="24" y="51" width="26" height="26" rx="6" fill="url(#redBtn)"/>
+  <text x="37" y="69" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">AC</text>
+  <text x="60" y="69" fill="#f9fafb" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Asset Collector</text>
+
+  <!-- Status Pill -->
+  <rect x="188" y="52" width="128" height="24" rx="12" fill="#064e3b" stroke="#059669" stroke-width="1"/>
+  <circle cx="202" cy="64" r="4" fill="#34d399"/>
+  <text x="213" y="68" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Services Active</text>
+
+  <!-- Nav Tabs -->
+  <rect x="880" y="50" width="116" height="28" rx="6" fill="#1f2937" stroke="#e11d48" stroke-width="1.2"/>
+  <text x="938" y="68" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Dashboard</text>
+  <rect x="1006" y="50" width="126" height="28" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="1069" y="68" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Logs &amp; System</text>
+
+  <!-- Action Toolbar -->
+  <rect x="12" y="96" width="1176" height="46" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+  <text x="26" y="124" fill="#e5e7eb" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Collected Assets</text>
+
+  <rect x="148" y="106" width="160" height="26" rx="5" fill="#0b0f17" stroke="#374151" stroke-width="1"/>
+  <text x="160" y="123" fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Asset Inventory</text>
+  <text x="276" y="123" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="11">.xlsx</text>
+
+  <!-- Toolbar Buttons -->
+  <rect x="318" y="106" width="88" height="26" rx="5" fill="#065f46" stroke="#10b981" stroke-width="1"/>
+  <text x="362" y="123" text-anchor="middle" fill="#ecfdf5" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Save Sheet</text>
+
+  <rect x="414" y="106" width="92" height="26" rx="5" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1"/>
+  <text x="460" y="123" text-anchor="middle" fill="#eff6ff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Record Data</text>
+
+  <rect x="646" y="106" width="100" height="26" rx="5" fill="#0f172a" stroke="#3b82f6" stroke-width="1"/>
+  <text x="696" y="123" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">New Workbook</text>
+
+  <rect x="754" y="106" width="92" height="26" rx="5" fill="#7f1d1d" stroke="#ef4444" stroke-width="1"/>
+  <text x="800" y="123" text-anchor="middle" fill="#fee2e2" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Report (PDF)</text>
+
+  <rect x="854" y="106" width="96" height="26" rx="5" fill="#065f46" stroke="#10b981" stroke-width="1"/>
+  <text x="902" y="123" text-anchor="middle" fill="#d1fae5" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Save as .xlsx</text>
+
+  <rect x="958" y="106" width="118" height="26" rx="5" fill="#083344" stroke="#06b6d4" stroke-width="1"/>
+  <text x="1017" y="123" text-anchor="middle" fill="#cffafe" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Scan CCTV / NVR</text>
+
+  <rect x="1084" y="106" width="90" height="26" rx="5" fill="#1f2937" stroke="#4b5563" stroke-width="1"/>
+  <text x="1129" y="123" text-anchor="middle" fill="#e5e7eb" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Refresh</text>
+
+  <!-- Main Spreadsheet Grid -->
+  <rect x="12" y="150" width="1176" height="320" rx="8" fill="#0d1117" stroke="#1f2937" stroke-width="1"/>
+  <!-- Table Header -->
+  <rect x="13" y="151" width="1174" height="32" rx="6" fill="#161b22"/>
+  <line x1="12" y1="183" x2="1188" y2="183" stroke="#e11d48" stroke-width="2"/>
+
+  <g fill="#e5e7eb" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">
+    <text x="26" y="171">#</text>
+    <text x="54" y="171">DEVICE NAME</text>
+    <text x="165" y="171">MANUFACTURER</text>
+    <text x="275" y="171">MODEL</text>
+    <text x="395" y="171">WIN ACTIVATED</text>
+    <text x="498" y="171">OS VERSION</text>
+    <text x="615" y="171">OFFICE</text>
+    <text x="720" y="171">ANTIVIRUS</text>
+    <text x="825" y="171">CPU / RAM</text>
+    <text x="970" y="171">IP ADDRESS</text>
+    <text x="1085" y="171">IP TYPE</text>
+  </g>
+
+  <!-- Row 1 (Selected Red Highlight) -->
+  <rect x="13" y="184" width="1174" height="34" fill="#3b0d16"/>
+  <g fill="#f9fafb" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+    <text x="26" y="205" fill="#fda4af" font-weight="700">1</text>
+    <text x="54" y="205" font-weight="600">FINANCE-PC-01</text>
+    <text x="165" y="205">Dell Inc.</text>
+    <text x="275" y="205">OptiPlex 7010</text>
+    <text x="395" y="205" fill="#34d399">Yes</text>
+    <text x="498" y="205">Windows 11 Pro</text>
+    <text x="615" y="205">Business Std</text>
+    <text x="720" y="205" fill="#34d399">Defender Active</text>
+    <text x="825" y="205">i7-13700 / 16 GB</text>
+    <text x="970" y="205" fill="#93c5fd">192.168.4.21</text>
+    <text x="1085" y="205">Static</text>
+  </g>
+
+  <!-- Row 2 -->
+  <line x1="12" y1="218" x2="1188" y2="218" stroke="#1f2937" stroke-width="1"/>
+  <g fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+    <text x="26" y="239" fill="#6b7280">2</text>
+    <text x="54" y="239" font-weight="600">HR-LAPTOP-04</text>
+    <text x="165" y="239">HP</text>
+    <text x="275" y="239">ProBook 450 G9</text>
+    <text x="395" y="239" fill="#34d399">Yes</text>
+    <text x="498" y="239">Windows 11 Pro</text>
+    <text x="615" y="239">Office 2021</text>
+    <text x="720" y="239" fill="#34d399">Defender Active</text>
+    <text x="825" y="239">i5-1235U / 16 GB</text>
+    <text x="970" y="239" fill="#93c5fd">192.168.4.45</text>
+    <text x="1085" y="239">DHCP</text>
+  </g>
+
+  <!-- Row 3 -->
+  <line x1="12" y1="252" x2="1188" y2="252" stroke="#1f2937" stroke-width="1"/>
+  <rect x="13" y="253" width="1174" height="34" fill="#11161f"/>
+  <g fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+    <text x="26" y="273" fill="#6b7280">3</text>
+    <text x="54" y="273" font-weight="600">DESIGN-WS-02</text>
+    <text x="165" y="273">Lenovo</text>
+    <text x="275" y="273">ThinkStation P3</text>
+    <text x="395" y="273" fill="#34d399">Yes</text>
+    <text x="498" y="273">Windows 11 Pro</text>
+    <text x="615" y="273">Business Std</text>
+    <text x="720" y="273" fill="#34d399">Defender Active</text>
+    <text x="825" y="273">i9-13900 / 32 GB</text>
+    <text x="970" y="273" fill="#93c5fd">192.168.4.18</text>
+    <text x="1085" y="273">Static</text>
+  </g>
+
+  <!-- Row 4 -->
+  <line x1="12" y1="287" x2="1188" y2="287" stroke="#1f2937" stroke-width="1"/>
+  <g fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+    <text x="26" y="308" fill="#6b7280">4</text>
+    <text x="54" y="308" font-weight="600">IT-SUPPORT-01</text>
+    <text x="165" y="308">ASUS</text>
+    <text x="275" y="308">ExpertCenter D7</text>
+    <text x="395" y="308" fill="#34d399">Yes</text>
+    <text x="498" y="308">Windows 10 Pro</text>
+    <text x="615" y="308">Office 2019</text>
+    <text x="720" y="308" fill="#34d399">ESET Endpoint</text>
+    <text x="825" y="308">i5-11400 / 16 GB</text>
+    <text x="970" y="308" fill="#93c5fd">192.168.4.62</text>
+    <text x="1085" y="308">Static</text>
+  </g>
+
+  <!-- Row 5 -->
+  <line x1="12" y1="322" x2="1188" y2="322" stroke="#1f2937" stroke-width="1"/>
+  <rect x="13" y="323" width="1174" height="34" fill="#11161f"/>
+  <g fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+    <text x="26" y="344" fill="#6b7280">5</text>
+    <text x="54" y="344" font-weight="600">RECEPTION-01</text>
+    <text x="165" y="344">Dell Inc.</text>
+    <text x="275" y="344">Vostro 3910</text>
+    <text x="395" y="344" fill="#34d399">Yes</text>
+    <text x="498" y="344">Windows 11 Home</text>
+    <text x="615" y="344">Office 365</text>
+    <text x="720" y="344" fill="#34d399">Defender Active</text>
+    <text x="825" y="344">i3-12100 / 8 GB</text>
+    <text x="970" y="344" fill="#93c5fd">192.168.4.77</text>
+    <text x="1085" y="344">DHCP</text>
+  </g>
+
+  <!-- Sheet Tabs Bar -->
+  <rect x="12" y="476" width="1176" height="34" rx="6" fill="#0f141d" stroke="#1f2937" stroke-width="1"/>
+  <rect x="20" y="481" width="84" height="24" rx="4" fill="#1f2937"/>
+  <line x1="20" y1="481" x2="104" y2="481" stroke="#e11d48" stroke-width="2.5"/>
+  <text x="62" y="497" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">Systems</text>
+
+  <g fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500">
+    <rect x="112" y="481" width="80" height="24" rx="4" fill="#111827"/>
+    <text x="152" y="497" text-anchor="middle">Monitor</text>
+    <rect x="200" y="481" width="94" height="24" rx="4" fill="#111827"/>
+    <text x="247" y="497" text-anchor="middle">Peripherals</text>
+    <rect x="302" y="481" width="76" height="24" rx="4" fill="#111827"/>
+    <text x="340" y="497" text-anchor="middle">Printers</text>
+    <rect x="386" y="481" width="68" height="24" rx="4" fill="#111827"/>
+    <text x="420" y="497" text-anchor="middle">CCTV</text>
+    <rect x="462" y="481" width="68" height="24" rx="4" fill="#111827"/>
+    <text x="496" y="497" text-anchor="middle">NVR</text>
+    <rect x="538" y="481" width="26" height="24" rx="4" fill="#111827"/>
+    <text x="551" y="497" text-anchor="middle">+</text>
+  </g>
+
+  <!-- Selected Record Details Inspector -->
+  <rect x="12" y="518" width="1176" height="148" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+  <text x="28" y="542" fill="#f9fafb" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Selected Record Details — FINANCE-PC-01</text>
+  <line x1="12" y1="552" x2="1188" y2="552" stroke="#1f2937" stroke-width="1"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11">
+    <rect x="28" y="566" width="265" height="38" rx="6" fill="#0b0f17" stroke="#1f2937"/>
+    <text x="40" y="581" fill="#6b7280" font-size="9.5" font-weight="600">SERIAL NUMBER</text>
+    <text x="40" y="596" fill="#f3f4f6" font-weight="600">8H9K2X3</text>
+
+    <rect x="310" y="566" width="265" height="38" rx="6" fill="#0b0f17" stroke="#1f2937"/>
+    <text x="322" y="581" fill="#6b7280" font-size="9.5" font-weight="600">WINDOWS PRODUCT KEY</text>
+    <text x="322" y="596" fill="#34d399" font-weight="600">VK7JG-NPHTM-C97JM-9MPGT-3V66T</text>
+
+    <rect x="592" y="566" width="265" height="38" rx="6" fill="#0b0f17" stroke="#1f2937"/>
+    <text x="604" y="581" fill="#6b7280" font-size="9.5" font-weight="600">STORAGE &amp; DISK TYPE</text>
+    <text x="604" y="596" fill="#f3f4f6" font-weight="600">512 GB NVMe SSD</text>
+
+    <rect x="874" y="566" width="295" height="38" rx="6" fill="#0b0f17" stroke="#1f2937"/>
+    <text x="886" y="581" fill="#6b7280" font-size="9.5" font-weight="600">NETWORK (MAC / IP / TYPE)</text>
+    <text x="886" y="596" fill="#93c5fd" font-weight="600">A4:BB:6D:12:9F:01 · 192.168.4.21 (Static)</text>
+
+    <rect x="28" y="614" width="547" height="38" rx="6" fill="#0b0f17" stroke="#1f2937"/>
+    <text x="40" y="629" fill="#6b7280" font-size="9.5" font-weight="600">INSTALLED APPLICATIONS</text>
+    <text x="40" y="644" fill="#d1d5db">Microsoft 365 Business Standard, Google Chrome, Adobe Acrobat, TallyPrime</text>
+
+    <rect x="592" y="614" width="577" height="38" rx="6" fill="#0b0f17" stroke="#1f2937"/>
+    <text x="604" y="629" fill="#6b7280" font-size="9.5" font-weight="600">USER ACCOUNTS &amp; GPU</text>
+    <text x="604" y="644" fill="#d1d5db">Accounts: Admin, FinanceUser · GPU: Intel UHD Graphics 770</text>
+  </g>
+</svg>

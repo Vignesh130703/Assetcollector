@@ -10,6 +10,10 @@ Discover, organize, edit, and export complete hardware, software, peripheral, pr
 [![100% Local](https://img.shields.io/badge/Privacy-100%25_Local_Network-1B5E20?style=for-the-badge&logo=shield&logoColor=white)](#-privacy--data-safety)
 [![Exports](https://img.shields.io/badge/Export-Excel_%26_Portrait_PDF-0288D1?style=for-the-badge)](#-professional-reporting--exports)
 
+<br/><br/>
+
+<img src="./images/dashboard-preview.svg" alt="Asset Collector Dashboard Preview" width="100%" />
+
 </div>
 
 ---
@@ -31,6 +35,12 @@ Everything runs locally inside your own network. When you launch the app, the ho
 ---
 
 ## Key Features
+
+<div align="center">
+  <img src="./images/features-overview.svg" alt="Asset Collector Key Capabilities" width="100%" />
+</div>
+
+<br/>
 
 ### 1. Multi-Sheet Asset Inventory
 Organize your entire infrastructure across dedicated, customizable sheets:
@@ -70,6 +80,12 @@ Organize your entire infrastructure across dedicated, customizable sheets:
 ---
 
 ### 3. Professional Reporting & Exports
+
+<div align="center">
+  <img src="./images/reports-preview.svg" alt="Multi-Sheet Excel and Portrait A4 PDF Reports" width="100%" />
+</div>
+
+<br/>
 
 - **Excel Workbook (`.xlsx`)**
   - Exports multi-sheet workbooks with formatted headers, AutoFilters, frozen header rows, OS-based row color coding, and tailored columns for each sheet (`Systems`, `Monitor`, `Peripherals`, `Printers`, `CCTV`, `NVR`).

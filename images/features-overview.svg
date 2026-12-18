@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620">
+  <rect width="1200" height="620" rx="14" fill="#0b0f17" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="600" y="54" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="1">ASSET COLLECTOR — KEY CAPABILITIES</text>
+  <rect x="510" y="68" width="180" height="4" rx="2" fill="#e11d48"/>
+
+  <!-- Card 1: Systems & Licenses -->
+  <rect x="44" y="102" width="352" height="222" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="66" y="124" width="44" height="44" rx="10" fill="#3b0d16" stroke="#e11d48" stroke-width="1.2"/>
+  <rect x="77" y="136" width="22" height="15" rx="2" fill="none" stroke="#fda4af" stroke-width="2"/>
+  <line x1="82" y1="157" x2="94" y2="157" stroke="#fda4af" stroke-width="2"/>
+  <text x="124" y="146" fill="#f9fafb" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Systems &amp; Licenses</text>
+  <text x="124" y="164" fill="#e11d48" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Full Hardware &amp; Software Audit</text>
+  <g fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    <text x="66" y="198">• Device Name, OEM, Model &amp; Serial #</text>
+    <text x="66" y="222">• Windows Activation &amp; Product Key</text>
+    <text x="66" y="246">• Office Edition, Antivirus &amp; Apps</text>
+    <text x="66" y="270">• CPU, GPU, RAM, Disk Type &amp; Storage</text>
+    <text x="66" y="294">• MAC Address, IP &amp; DHCP / Static</text>
+  </g>
+
+  <!-- Card 2: Monitors & Peripherals -->
+  <rect x="424" y="102" width="352" height="222" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="446" y="124" width="44" height="44" rx="10" fill="#0c2d48" stroke="#3b82f6" stroke-width="1.2"/>
+  <rect x="456" y="136" width="24" height="16" rx="2" fill="none" stroke="#93c5fd" stroke-width="2"/>
+  <line x1="468" y1="152" x2="468" y2="158" stroke="#93c5fd" stroke-width="2"/>
+  <text x="504" y="146" fill="#f9fafb" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Monitors &amp; Peripherals</text>
+  <text x="504" y="164" fill="#60a5fa" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">External Hardware Tracking</text>
+  <g fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    <text x="446" y="198">• External Monitor Size, Brand &amp; Model</text>
+    <text x="446" y="222">• Monitor Serial Number Extraction</text>
+    <text x="446" y="246">• Skips Built-In Laptop Displays</text>
+    <text x="446" y="270">• Keyboards, Mice &amp; Audio Devices</text>
+    <text x="446" y="294">• Organized into Dedicated Sheets</text>
+  </g>
+
+  <!-- Card 3: Printers -->
+  <rect x="804" y="102" width="352" height="222" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="826" y="124" width="44" height="44" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.2"/>
+  <rect x="837" y="137" width="22" height="14" rx="2" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+  <line x1="841" y1="155" x2="855" y2="155" stroke="#6ee7b7" stroke-width="2"/>
+  <text x="884" y="146" fill="#f9fafb" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Printers Inventory</text>
+  <text x="884" y="164" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Local &amp; Shared Network Printers</text>
+  <g fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    <text x="826" y="198">• Captures Printer Name, Brand &amp; Model</text>
+    <text x="826" y="222">• Resolves Network Printer IP Address</text>
+    <text x="826" y="246">• Captures Shared UNC Network Paths</text>
+    <text x="826" y="270">• Auto-Deduplicates Shared Printers</text>
+    <text x="826" y="294">• Dedicated Printers Sheet</text>
+  </g>
+
+  <!-- Card 4: CCTV & NVR Scanner -->
+  <rect x="44" y="352" width="352" height="222" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="66" y="374" width="44" height="44" rx="10" fill="#083344" stroke="#06b6d4" stroke-width="1.2"/>
+  <circle cx="88" cy="396" r="10" fill="none" stroke="#67e8f9" stroke-width="2"/>
+  <circle cx="88" cy="396" r="4" fill="#67e8f9"/>
+  <text x="124" y="396" fill="#f9fafb" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">CCTV &amp; NVR Scanner</text>
+  <text x="124" y="414" fill="#22d3ee" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Fast Subnet Discovery</text>
+  <g fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    <text x="66" y="448">• Scan Any Local or Custom IP Subnet</text>
+    <text x="66" y="472">• Live Progress &amp; 10s Response Window</text>
+    <text x="66" y="496">• Captures IP Address, Brand &amp; Model</text>
+    <text x="66" y="520">• Separates Cameras into CCTV Sheet</text>
+    <text x="66" y="544">• Separates Recorders into NVR Sheet</text>
+  </g>
+
+  <!-- Card 5: Interactive Spreadsheet & Self-View -->
+  <rect x="424" y="352" width="352" height="222" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="446" y="374" width="44" height="44" rx="10" fill="#311042" stroke="#a855f7" stroke-width="1.2"/>
+  <rect x="457" y="386" width="22" height="18" rx="2" fill="none" stroke="#d8b4fe" stroke-width="2"/>
+  <line x1="457" y1="393" x2="479" y2="393" stroke="#d8b4fe" stroke-width="2"/>
+  <text x="504" y="396" fill="#f9fafb" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Host &amp; Client Self-View</text>
+  <text x="504" y="414" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Flexible Data Management</text>
+  <g fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    <text x="446" y="448">• Manual Record Data Row Entry</text>
+    <text x="446" y="472">• Drag-and-Drop Row Reordering</text>
+    <text x="446" y="496">• Right-Click Move to Sheet / Delete</text>
+    <text x="446" y="520">• Browser Self-View for LAN Clients</text>
+    <text x="446" y="544">• Real-Time Activity Logs &amp; Filtering</text>
+  </g>
+
+  <!-- Card 6: Privacy & Zero Setup -->
+  <rect x="804" y="352" width="352" height="222" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="826" y="374" width="44" height="44" rx="10" fill="#422006" stroke="#f59e0b" stroke-width="1.2"/>
+  <path d="M848 384 L858 388 V397 C858 403 853 408 848 410 C843 408 838 403 838 397 V388 Z" fill="none" stroke="#fcd34d" stroke-width="2"/>
+  <text x="884" y="396" fill="#f9fafb" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">100% Local &amp; Zero Setup</text>
+  <text x="884" y="414" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Private, Safe &amp; Portable</text>
+  <g fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    <text x="826" y="448">• Single Standalone .exe Launcher</text>
+    <text x="826" y="472">• Zero Cloud Uploads or Tracking</text>
+    <text x="826" y="496">• Clean Startup &amp; Unsaved Data Alert</text>
+    <text x="826" y="520">• Clean Shutdown on Window Close</text>
+    <text x="826" y="544">• Local Workbook Save &amp; Reload</text>
+  </g>
+</svg>
