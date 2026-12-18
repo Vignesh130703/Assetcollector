@@ -6,7 +6,7 @@
 
 Discover, organize, edit, and export complete hardware, software, peripheral, printer, and CCTV/NVR inventories across your local network — with zero installation and 100% on-premise privacy.
 
-[![Download Latest Release](https://img.shields.io/badge/Download-AssetCollector.exe-D50000?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Vignesh130703/Assetcollector/releases)
+[![Download Latest Release](https://img.shields.io/badge/Download-AssetCollector.exe-D50000?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Vignesh130703/Assetcollector/raw/main/AssetCollector.exe)
 [![100% Local](https://img.shields.io/badge/Privacy-100%25_Local_Network-1B5E20?style=for-the-badge&logo=shield&logoColor=white)](#-privacy--data-safety)
 [![Exports](https://img.shields.io/badge/Export-Excel_%26_Portrait_PDF-0288D1?style=for-the-badge)](#-professional-reporting--exports)
 
@@ -28,7 +28,7 @@ Everything runs locally inside your own network. When you launch the app, the ho
 
 ## Download & Quick Start
 
-1. Go to the **[Releases Page](https://github.com/Vignesh130703/Assetcollector/releases)** and download **`AssetCollector.exe`**.
+1. Download **[`AssetCollector.exe`](https://github.com/Vignesh130703/Assetcollector/raw/main/AssetCollector.exe)** directly from this repository.
 2. Double-click **`AssetCollector.exe`** to launch the application — no setup wizard or extra software required.
 3. Start collecting device inventories, scanning your network for cameras and NVRs, or adding records manually.
 
