@@ -1,154 +1,92 @@
 <div align="center">
 
-<img src="./docs/images/hero-banner.svg" alt="Asset Collector Banner" width="100%" />
+# Asset Collector
 
-<br/>
-<br/>
+**All-in-One Local Network Asset Inventory & Auditing Desktop App**
 
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero_Install-00C853?style=for-the-badge&logo=windows&logoColor=white)](#-instant-start-zero-setup)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20|%20macOS%20|%20Linux-0288D1?style=for-the-badge)](#-client-audit-collection)
-[![Excel Reporting](https://img.shields.io/badge/Export-Native_ExcelJS_(.xlsx)-1B5E20?style=for-the-badge&logo=microsoftexcel&logoColor=white)](#-enterprise-excel-reporting)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25_Local_Network-D50000?style=for-the-badge&logo=shield&logoColor=white)](#-architecture--privacy)
+Discover, organize, edit, and export complete hardware, software, peripheral, printer, and CCTV/NVR inventories across your local network — with zero installation and 100% on-premise privacy.
 
-<p align="center">
-  <b>A zero-dependency, agentless network asset collector &amp; inventory auditor.</b><br>
-  Capture deep hardware, software licenses, antivirus telemetry, and OS states in seconds with a single terminal command.<br>
-  Exports client-ready, OS-color-coded Excel spreadsheets with AutoFilters and frozen headers.
-</p>
-
-[Quick Start](#-instant-start-zero-setup) • [Client Audit Guide](#-client-audit-collection) • [Excel Format Specs](#-enterprise-excel-reporting) • [Architecture](#-architecture--privacy) • [Screenshots & UI](#-interface-highlights)
+[![Download Latest Release](https://img.shields.io/badge/Download-AssetCollector.exe-D50000?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Vignesh130703/Assetcollector/releases)
+[![100% Local](https://img.shields.io/badge/Privacy-100%25_Local_Network-1B5E20?style=for-the-badge&logo=shield&logoColor=white)](#-privacy--data-safety)
+[![Exports](https://img.shields.io/badge/Export-Excel_%26_Portrait_PDF-0288D1?style=for-the-badge)](#-professional-reporting--exports)
 
 </div>
 
 ---
 
-## ⚡ Instant Start (Zero Setup)
+## Overview
 
-Asset Collector requires **no prior software installations** on the host machine. You do not need Git, Node.js, Python, or npm.
+**Asset Collector** is a standalone Windows desktop application built for IT administrators, network engineers, and system auditors. Instead of manually checking machines one by one or relying on cloud-based agents, Asset Collector brings every workstation, monitor, peripheral, printer, CCTV camera, and NVR on your network into a single, spreadsheet-style workspace.
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                      1-CLICK LAUNCH                         │
-│                                                             │
-│   Double-click  👉  Inventory.exe                           │
-│                                                             │
-│   Dashboard opens automatically: http://localhost:8080      │
-└─────────────────────────────────────────────────────────────┘
-```
-
-> **Prefer command line?**  
-> An embedded portable Node runtime is bundled in the root directory:
-> ```cmd
-> .\node.exe server\server.js
-> ```
+Everything runs locally inside your own network. When you launch the app, the host dashboard opens immediately; when you close the app window, all background services stop cleanly.
 
 ---
 
-## 🏗️ Architecture & Privacy
+## Download & Quick Start
 
-Asset Collector operates a **dual-server architecture** inside a private local network:
-
-<div align="center">
-  <img src="./docs/images/architecture.svg" alt="Asset Collector Architecture Flowchart" width="100%" />
-</div>
-
-- **Port 8080 (Web Dashboard)**: Interactive GUI, real-time activity loggers, multi-sheet navigation, and custom column configurations.
-- **Port 8081 (Telemetry Receiver)**: High-speed ingestion API and dynamic PowerShell/Bash script server.
-- **100% Offline & Private**: Telemetry never touches third-party clouds or external trackers. Data stays completely on your network.
+1. Go to the **[Releases Page](https://github.com/Vignesh130703/Assetcollector/releases)** and download **`AssetCollector.exe`**.
+2. Double-click **`AssetCollector.exe`** to launch the application — no setup wizard or extra software required.
+3. Start collecting device inventories, scanning your network for cameras and NVRs, or adding records manually.
 
 ---
 
-## 📡 Client Audit Collection
+## Key Features
 
-Any client computer connected to your LAN or Wi-Fi can report its full audit state in under 5 seconds. **No client agent installation is needed.**
+### 1. Multi-Sheet Asset Inventory
+Organize your entire infrastructure across dedicated, customizable sheets:
 
-### 🖥️ Windows Devices
-Open **PowerShell (Run as Administrator)** on the client device and run:
-
-```powershell
-irm http://<HOST-IP>:8081/run.ps1 | iex
-```
-*(Replace `<HOST-IP>` with the address shown in your dashboard header, e.g. `192.168.1.100`)*
-
-### 🍎 macOS & 🐧 Linux Devices
-Open the Terminal on the target machine and execute:
-
-```bash
-curl -s http://<HOST-IP>:8081/collect.sh | bash
-```
-
----
-
-## 🔍 Data Points Captured Per Device
-
-| Category | Telemetry & Audit Parameters Captured |
-|:---|:---|
-| <img src="./docs/images/home.png" width="16" /> **Hardware** | Computer Name, Motherboard Serial #, OEM Manufacturer, Model, CPU specs, RAM (GB), GPU adapter & VRAM, Disk Drive Media (NVMe / SSD / HDD), Total & Free Storage |
-| <img src="./docs/images/filter.png" width="16" /> **Operating System** | OS Edition & Build Version, Windows Activation State, Licensing Channel (Retail, OEM, Volume) |
-| <img src="./docs/images/file-excel.png" width="16" /> **Software Suite** | MS Office Installation State, Office Version & Channel, Complete Installed Applications catalog with Publisher & Version metadata |
-| <img src="./docs/images/log-file.png" width="16" /> **Security & Net** | Active Antivirus Name, Real-Time Protection status, Antivirus Definition currency, Local User Accounts & Privilege Levels, Physical LAN & Wi-Fi MAC Addresses |
+- **Systems**
+  - Captures device name, manufacturer, model, and serial number.
+  - Detects **Windows Activation** status, **Windows Product Key**, OS version, and licensing channel.
+  - Identifies **Microsoft Office** edition and license status (including Business Standard / Retail / Volume).
+  - Catalogs installed applications, antivirus name, protection status, and subscription state.
+  - Collects hardware specifications: CPU, GPU, RAM, total storage, and disk type (NVMe / SSD / HDD).
+  - Records local user accounts, LAN & Wi-Fi MAC addresses, IP address, and network assignment (**DHCP** or **Static**).
+- **Monitors**
+  - Automatically detects connected external monitors (skipping built-in laptop screens) with screen size, brand, model, and serial number.
+- **Peripherals**
+  - Catalogs connected keyboards, mice, audio devices, and external accessories with category, brand, and model.
+- **Printers**
+  - Lists local and network printers with printer name, brand, model, and IP address or network share path — automatically deduplicated across machines.
+- **CCTV & NVR**
+  - Built-in network scanner with subnet selection and live progress indicator to discover IP cameras and NVR/DVR recorders, capturing IP address, brand, and model into separate `CCTV` and `NVR` sheets.
 
 ---
 
-## 📊 Enterprise Excel Reporting
+### 2. Host Dashboard & Client Self-View
 
-The export system is powered by **ExcelJS** with native OpenXML rendering:
-
-<div align="center">
-
-| Section | Visual Specification | Excel Feature |
-|:---|:---|:---|
-| **Header Row** | Solid Dark Navy (`#17365D`), 12pt Bold White Text, 28pt Row Height | **AutoFilter Dropdowns** on all columns |
-| **Windows Row** | Subtle Light Blue (`#DCEAF7`) with dynamic alternating shades | Full row OS visual differentiation |
-| **macOS Row** | Subtle Light Purple (`#E9DDF7`) with dynamic alternating shades | Full row OS visual differentiation |
-| **Linux Row** | Subtle Light Green (`#DDEEDC`) with dynamic alternating shades | Full row OS visual differentiation |
-| **Freeze Pane** | Top row locked (`ySplit: 1`) | **Frozen Pane**: Headers remain visible on scroll |
-| **All Apps Tab** | Dedicated Catalog Worksheet | Full catalog of installed software per device |
-
-</div>
+- **Host Control Panel**:
+  - Interactive dark-themed spreadsheet interface with multi-sheet tabs and custom sheet creation.
+  - **Drag-and-Drop Reordering**: Grab and move rows up or down within any sheet.
+  - **Right-Click Context Menu**: Move selected records between sheets or delete entries in one click.
+  - **Manual Record Entry**: Use **Record Data** to insert a new blank row in any sheet and enter asset details directly.
+  - **Inline Editing & Details Inspector**: Click any row to view or edit individual fields in the detail panel below.
+  - **Live Search & Service Controls**: Filter records instantly and monitor active background services.
+- **Client Self-View**:
+  - Devices on the same local network can open the host's LAN address in a browser to view, edit, and submit their own system details straight to the host dashboard.
+- **Live Activity Logs**:
+  - Real-time log viewer with filtering, auto-scroll, and quick connection status for the host.
 
 ---
 
-## 📁 Project Directory Map
+### 3. Professional Reporting & Exports
 
-```text
-Asset collector/
-├── Inventory.exe                # Standalone Windows launcher with system tray
-├── node.exe                     # Bundled portable Node.js runtime
-├── docs/                        # Modern SVG graphics & diagrams
-│   └── images/
-│       ├── hero-banner.svg      # High-res vector dashboard banner
-│       ├── architecture.svg     # Complete dual-server network flowchart
-│       └── *.png                # High-contrast action icons
-├── public/                      # Web interface
-│   ├── index.html               # Main enterprise dashboard layout
-│   ├── app.js                   # Client state, table rendering & ExcelJS exporter
-│   ├── theme.css                # Dark enterprise theme
-│   ├── vendor/                  # Offline vendor bundles (ExcelJS)
-│   └── assets/png/              # UI Action iconography
-├── server/                      # Dual-server system
-│   ├── server.js                # Master process supervisor
-│   ├── apiServer.js             # Port 8081: Ingestion & dynamic scripts
-│   ├── webServer.js             # Port 8080: Web dashboard server
-│   └── StandaloneApp.cs         # C# launcher source
-├── client/                      # Agentless audit scripts
-│   ├── Collect-And-Report.ps1   # Native Windows WMI/CIM/Registry collector
-│   ├── collect.sh               # macOS & Linux audit script
-│   └── collect.py               # Cross-platform fallback script
-└── package.json                 # Project configuration
-```
+- **Excel Workbook (`.xlsx`)**
+  - Exports multi-sheet workbooks with formatted headers, AutoFilters, frozen header rows, OS-based row color coding, and tailored columns for each sheet (`Systems`, `Monitor`, `Peripherals`, `Printers`, `CCTV`, `NVR`).
+- **Portrait PDF Reports (`.pdf`)**
+  - Generates print-ready **Portrait A4** inventory reports with clean, sheet-specific tables and compact system cards designed to fit **7–10 records per page**.
 
 ---
 
-## 💾 Snapshots & Recent Assets
+### 4. Privacy & Data Safety
 
-- **Zero-Data Loss Auto-Snapshots**: Inventory is automatically backed up every 60 seconds into `Documents/AssetCollector`.
-- **1-Click Historical Inspection**: Open and inspect historical reports from the Recent Assets drawer with instantaneous popup dismissal.
-- **Non-Destructive Workflows**: Historical sheets can be reviewed, edited, or re-exported without overwriting existing data.
+- **100% On-Premise**: No cloud uploads, no external tracking, and no third-party servers. All inventory data stays strictly on your local network.
+- **Clean Startup & Save Guard**: Starts with a clean workspace until you load or collect data, and alerts you before closing or refreshing if you have unsaved changes.
+- **Save & Reload Anytime**: Save your workbook locally and reload historical snapshots whenever needed.
 
 ---
 
 <div align="center">
-  <sub>Engineered for IT Administrators, Network Engineers, and Compliance Auditors.</sub><br>
-  <sub>100% On-Premise · Agentless · Zero-Setup</sub>
+  <sub>Developed by <b>BhalaViknesh Ramesh</b></sub><br>
+  <a href="https://github.com/Vignesh130703">GitHub</a> • <a href="https://www.linkedin.com/in/bhalavikneshramesh/">LinkedIn</a>
 </div>
